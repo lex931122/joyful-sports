@@ -61,32 +61,10 @@ body {
     text-decoration: none;
 }
 
-.nav-logo-icon {
-    width: 40px; height: 40px;
-    background: linear-gradient(135deg, var(--accent), var(--accent-dark));
-    border-radius: 10px;
-    display: flex;
-    align-items: center; justify-content: center;
-    color: white;
-    font-weight: 800;
-    font-size: 1.2rem;
-}
-
-.nav-logo-text {
-    display: flex; flex-direction: column;
-}
-
-.nav-logo-main {
-    font-size: 1.15rem;
-    font-weight: 700;
-    color: var(--text);
-    line-height: 1.2;
-}
-
-.nav-logo-sub {
-    font-size: 0.65rem;
-    color: var(--text-light);
-    letter-spacing: 1.5px;
+.nav-logo-img {
+    height: 38px;
+    width: auto;
+    display: block;
 }
 
 .nav-menu {
